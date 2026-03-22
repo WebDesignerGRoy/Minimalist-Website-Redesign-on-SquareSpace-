@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotless Trades | Melbourne Bathroom Renovations Done Right</title>
+  <meta name="description" content="Melbourne's trusted bathroom renovation company. Fixed pricing, licensed tradespeople, and quality finishes. Servicing Melbourne & South-East suburbs." />
+  <link rel="canonical" href="https://www.spotlesstrades.com.au/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #fdfcfa;
+      --fg: #1c2430;
+      --primary: #2a3447;
+      --primary-fg: #f7f5f0;
+      --secondary: #f2f0eb;
+      --secondary-fg: #1c2430;
+      --muted: #f0eeea;
+      --muted-fg: #6b7280;
+      --accent: #00BAE3;
+      --accent-fg: #1a2233;
+      --border: #e2e0dc;
+      --destructive: #e53e3e;
+      --radius: 0.5rem;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+      --shadow-lg: 0 10px 30px rgba(0,0,0,0.1), 0 4px 8px rgba(0,0,0,0.05);
+      --shadow-xl: 0 20px 50px rgba(0,0,0,0.12), 0 8px 16px rgba(0,0,0,0.06);
+    }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-wrap: break-word;
+    }
+    h1, h2, h3, h4, h5, h6 { letter-spacing: -0.02em; text-wrap: balance; line-height: 1.15; }
+    p { text-wrap: pretty; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    button { cursor: pointer; font-family: inherit; }
+    ul { list-style: none; }
+
+    /* ===== UTILITIES ===== */
+    .container { max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+    .text-accent { color: var(--accent); }
+    .text-muted { color: var(--muted-fg); }
+    .text-primary { color: var(--primary); }
+    .text-center { text-align: center; }
+    .font-bold { font-weight: 700; }
+    .font-semibold { font-weight: 600; }
+    .uppercase { text-transform: uppercase; }
+    .tracking-widest { letter-spacing: 0.1em; }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.625rem 1.5rem; border-radius: var(--radius);
+      font-size: 0.875rem; font-weight: 500; white-space: nowrap;
+      border: none; transition: all 0.2s ease; text-decoration: none;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-accent { background: var(--accent); color: var(--accent-fg); }
+    .btn-accent:hover { background: #00BAE3; }
+    .btn-outline { background: transparent; border: 1px solid var(--border); color: var(--fg); }
+    .btn-outline:hover { background: var(--secondary); }
+    .btn-lg { padding: 0.75rem 2rem; font-size: 0.9375rem; }
+    .btn-full { width: 100%; justify-content: center; }
+
+    /* ===== SCROLL REVEAL ===== */
+    .reveal {
+      opacity: 0; transform: translateY(16px); filter: blur(3px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out, filter 0.7s ease-out;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); filter: blur(0); }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(253,252,250,0.95); backdrop-filter: blur(8px);
+      transition: box-shadow 0.3s ease;
+    }
+    .navbar.scrolled { box-shadow: var(--shadow-sm); }
+    .navbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px;
+    }
+    .navbar-logo { font-size: 1.25rem; font-weight: 700; color: var(--primary); letter-spacing: -0.02em; }
+    .navbar-links { display: flex; align-items: center; gap: 0.25rem; }
+    .navbar-links a {
+      padding: 0.5rem 0.75rem; font-size: 0.875rem; font-weight: 500;
+      color: rgba(28,36,48,0.7); border-radius: var(--radius);
+      transition: color 0.2s;
+    }
+    .navbar-links a:hover, .navbar-links a.active { color: var(--accent); }
+    .navbar-right { display: flex; align-items: center; gap: 0.75rem; }
+    .navbar-phone {
+      display: flex; align-items: center; gap: 0.375rem;
+      font-size: 0.875rem; font-weight: 500; color: rgba(28,36,48,0.7);
+      transition: color 0.2s;
+    }
+    .navbar-phone:hover { color: var(--fg); }
+    .hamburger {
+      display: none; background: none; border: none; padding: 0.5rem;
+      color: var(--fg);
+    }
+    .mobile-menu {
+      display: none; position: fixed; top: 0; right: 0; bottom: 0;
+      width: 280px; background: var(--bg); z-index: 200;
+      padding: 1.5rem; box-shadow: -4px 0 20px rgba(0,0,0,0.1);
+      transform: translateX(100%); transition: transform 0.3s ease;
+    }
+    .mobile-menu.open { transform: translateX(0); }
+    .mobile-overlay {
+      display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5);
+      z-index: 199;
+    }
+    .mobile-overlay.open { display: block; }
+    .mobile-menu-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+    .mobile-menu-close { background: none; border: none; padding: 0.5rem; color: var(--fg); font-size: 1.25rem; }
+    .mobile-menu a {
+      display: block; padding: 0.625rem 0.75rem; font-size: 0.875rem;
+      font-weight: 500; color: rgba(28,36,48,0.7); border-radius: var(--radius);
+      transition: all 0.2s;
+    }
+    .mobile-menu a:hover { color: var(--fg); background: var(--muted); }
+    .mobile-menu a.active { color: var(--accent); background: rgba(200,147,46,0.1); }
+
+    @media (max-width: 1023px) {
+      .navbar-links, .navbar-right { display: none; }
+      .hamburger { display: block; }
+      .mobile-menu { display: block; }
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 92vh; display: flex; align-items: center; padding-top: 64px;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+    }
+    .hero-eyebrow {
+      font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--accent); margin-bottom: 0.75rem;
+    }
+    .hero h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); color: var(--primary); margin-bottom: 1.5rem; }
+    .hero-desc { font-size: 1.125rem; color: var(--muted-fg); max-width: 32rem; line-height: 1.7; margin-bottom: 1.5rem; }
+    .hero-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.5rem; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 1.5rem; padding-top: 1rem; }
+    .hero-badge { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: var(--muted-fg); }
+    .hero-badge svg { color: var(--accent); }
+    .hero-image-wrap { position: relative; }
+    .hero-image {
+      width: 100%; border-radius: 1rem; box-shadow: var(--shadow-xl);
+      object-fit: cover; aspect-ratio: 3/4;
+    }
+    .hero-stat {
+      position: absolute; bottom: -1rem; left: -1rem;
+      background: var(--bg); border-radius: 0.75rem; box-shadow: var(--shadow-lg);
+      padding: 1rem 1.25rem;
+    }
+    .hero-stat-num { font-size: 1.5rem; font-weight: 700; color: var(--primary); font-variant-numeric: tabular-nums; }
+    .hero-stat-label { font-size: 0.75rem; color: var(--muted-fg); }
+    @media (max-width: 1023px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .hero-stat { display: none; }
+    }
+
+    /* ===== SECTIONS ===== */
+    .section { padding: 5rem 0; }
+    .section-lg { padding: 7rem 0; }
+    .section-alt { background: var(--secondary); }
+    .section-dark { background: var(--primary); color: var(--primary-fg); }
+    .section-header { text-align: center; margin-bottom: 3.5rem; }
+    .section-header h2 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); color: var(--primary); margin-bottom: 0.75rem; }
+    .section-dark .section-header h2 { color: var(--primary-fg); }
+    .section-header p { color: var(--muted-fg); max-width: 40rem; margin: 0 auto; }
+    .section-dark .section-header p { color: rgba(247,245,240,0.7); }
+
+    /* ===== VALUE PROPS ===== */
+    .props-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    .prop-card {
+      background: var(--bg); border-radius: 0.75rem; padding: 1.5rem;
+      box-shadow: var(--shadow-sm); transition: box-shadow 0.3s;
+    }
+    .prop-card:hover { box-shadow: var(--shadow-md); }
+    .prop-icon { width: 1.75rem; height: 1.75rem; color: var(--accent); margin-bottom: 1rem; }
+    .prop-card h3 { font-size: 1rem; font-weight: 600; color: var(--primary); margin-bottom: 0.25rem; }
+    .prop-card p { font-size: 0.875rem; color: var(--muted-fg); line-height: 1.6; }
+    @media (max-width: 767px) { .props-grid { grid-template-columns: 1fr; } }
+    @media (min-width: 768px) and (max-width: 1023px) { .props-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    /* ===== BEFORE/AFTER SLIDER ===== */
+    .ba-slider {
+      position: relative; width: 100%; aspect-ratio: 4/3; overflow: hidden;
+      border-radius: 0.75rem; cursor: col-resize; user-select: none;
+      touch-action: none; box-shadow: var(--shadow-lg); max-width: 48rem; margin: 0 auto;
+    }
+    .ba-slider img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .ba-before-wrap { position: absolute; inset: 0; overflow: hidden; }
+    .ba-divider {
+      position: absolute; top: 0; bottom: 0; width: 2px; background: rgba(255,255,255,0.9);
+      pointer-events: none; transform: translateX(-50%);
+    }
+    .ba-handle {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      width: 2.5rem; height: 2.5rem; background: #fff; border-radius: 50%;
+      box-shadow: var(--shadow-lg); display: flex; align-items: center; justify-content: center;
+    }
+    .ba-label {
+      position: absolute; top: 0.75rem; padding: 0.25rem 0.625rem;
+      border-radius: var(--radius); font-size: 0.75rem; font-weight: 500;
+      text-transform: uppercase; letter-spacing: 0.05em; pointer-events: none;
+    }
+    .ba-label-before { left: 0.75rem; background: rgba(42,52,71,0.8); color: var(--primary-fg); }
+    .ba-label-after { right: 0.75rem; background: rgba(200,147,46,0.9); color: var(--accent-fg); }
+
+    /* ===== SERVICES GRID ===== */
+    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    .service-card {
+      background: var(--bg); border-radius: 0.75rem; padding: 1.25rem;
+      box-shadow: var(--shadow-sm); transition: all 0.3s;
+    }
+    .service-card:hover { box-shadow: var(--shadow-md); }
+    .service-icon-wrap {
+      width: 2.5rem; height: 2.5rem; border-radius: 0.5rem;
+      background: rgba(200,147,46,0.1); display: flex; align-items: center;
+      justify-content: center; margin-bottom: 0.75rem; transition: background 0.3s;
+    }
+    .service-card:hover .service-icon-wrap { background: rgba(200,147,46,0.2); }
+    .service-icon-wrap svg { width: 1.25rem; height: 1.25rem; color: var(--accent); }
+    .service-card h3 { font-size: 0.875rem; font-weight: 600; color: var(--primary); margin-bottom: 0.25rem; }
+    .service-card p { font-size: 0.75rem; color: var(--muted-fg); line-height: 1.6; }
+    .services-link {
+      text-align: center; margin-top: 2.5rem; font-size: 0.875rem;
+      font-weight: 500; color: var(--accent);
+      text-decoration: underline; text-underline-offset: 4px;
+    }
+    .services-link:hover { color: #00BAE3; }
+    @media (max-width: 767px) { .services-grid { grid-template-columns: 1fr; } }
+    @media (min-width: 768px) and (max-width: 1023px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    /* ===== PROCESS STEPS ===== */
+    .process-list { max-width: 40rem; margin: 0 auto; }
+    .process-step { display: flex; gap: 1.25rem; }
+    .process-step-left { display: flex; flex-direction: column; align-items: center; }
+    .process-num {
+      width: 2.75rem; height: 2.75rem; border-radius: 50%;
+      background: var(--accent); color: var(--accent-fg);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.875rem; font-weight: 700; flex-shrink: 0;
+    }
+    .process-line { width: 1px; flex: 1; background: var(--border); min-height: 2rem; }
+    .process-step-content { padding-bottom: 2.5rem; }
+    .process-step-content h3 { font-size: 1.125rem; font-weight: 600; color: var(--primary); margin-top: 0.5rem; }
+    .process-step-content p { font-size: 0.875rem; color: var(--muted-fg); margin-top: 0.5rem; line-height: 1.6; }
+
+    /* ===== TESTIMONIALS ===== */
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; max-width: 64rem; margin: 0 auto; }
+    .testimonial-card {
+      background: var(--bg); border-radius: 0.75rem; padding: 1.5rem;
+      box-shadow: var(--shadow-sm); display: flex; flex-direction: column;
+    }
+    .stars { display: flex; gap: 2px; margin-bottom: 1rem; }
+    .star { width: 1rem; height: 1rem; color: var(--accent); fill: var(--accent); }
+    .testimonial-card blockquote { font-size: 0.875rem; color: rgba(28,36,48,0.8); line-height: 1.6; flex: 1; }
+    .testimonial-card .source { font-size: 0.75rem; color: var(--muted-fg); font-weight: 500; margin-top: 1rem; }
+    @media (max-width: 767px) { .testimonials-grid { grid-template-columns: 1fr; } }
+
+    /* ===== SERVICE AREAS ===== */
+    .areas-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem; max-width: 48rem; margin: 0 auto; }
+    .area-region h3 {
+      display: flex; align-items: center; gap: 0.5rem;
+      font-size: 1rem; font-weight: 600; color: var(--primary); margin-bottom: 1rem;
+    }
+    .area-region h3 svg { width: 1rem; height: 1rem; color: var(--accent); }
+    .area-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .area-tag {
+      font-size: 0.75rem; background: var(--secondary); color: var(--muted-fg);
+      padding: 0.25rem 0.625rem; border-radius: 9999px;
+    }
+    @media (max-width: 767px) { .areas-grid { grid-template-columns: 1fr; } }
+
+    /* ===== CTA BANNER ===== */
+    .cta-content { text-align: center; }
+    .cta-content h2 { font-size: clamp(1.75rem, 3.5vw, 2.5rem); color: var(--primary-fg); margin-bottom: 1rem; line-height: 1.15; }
+    .cta-content p { color: rgba(247,245,240,0.7); max-width: 32rem; margin: 0 auto 2rem; }
+    .cta-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1rem; }
+    .cta-phone { font-size: 0.875rem; color: rgba(247,245,240,0.7); transition: color 0.2s; }
+    .cta-phone:hover { color: var(--primary-fg); }
+
+    /* ===== FOOTER ===== */
+    .footer { background: var(--primary); color: var(--primary-fg); }
+    .footer-inner { padding: 4rem 0; }
+    .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5rem; }
+    .footer h3 { font-size: 1.125rem; font-weight: 700; margin-bottom: 1rem; }
+    .footer h4 {
+      font-size: 0.8125rem; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 0.08em; margin-bottom: 1rem;
+    }
+    .footer p, .footer a, .footer li { font-size: 0.875rem; color: rgba(247,245,240,0.7); line-height: 1.7; }
+    .footer a:hover { color: var(--primary-fg); }
+    .footer ul { display: flex; flex-direction: column; gap: 0.5rem; }
+    .footer-contact-item { display: flex; align-items: center; gap: 0.5rem; }
+    .footer-contact-item svg { width: 1rem; height: 1rem; flex-shrink: 0; }
+    .footer-bottom {
+      margin-top: 3rem; padding-top: 2rem;
+      border-top: 1px solid rgba(247,245,240,0.1);
+      text-align: center; font-size: 0.75rem; color: rgba(247,245,240,0.5);
+    }
+    @media (max-width: 767px) { .footer-grid { grid-template-columns: 1fr; } }
+    @media (min-width: 768px) and (max-width: 1023px) { .footer-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    /* ===== PAGE SECTIONS (About, Services detail, Portfolio, Contact, FAQ) ===== */
+    .page-top { padding-top: calc(64px + 5rem); padding-bottom: 5rem; }
+    .page-narrow { max-width: 48rem; margin: 0 auto; }
+    .page-medium { max-width: 56rem; margin: 0 auto; }
+    .page-eyebrow { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.75rem; }
+    .page-title { font-size: clamp(2rem, 4.5vw, 3rem); color: var(--primary); margin-bottom: 1rem; }
+    .page-desc { color: var(--muted-fg); margin-top: 1rem; max-width: 40rem; margin-left: auto; margin-right: auto; }
+    .prose { margin-top: 2rem; }
+    .prose p { color: var(--muted-fg); line-height: 1.8; margin-bottom: 1rem; }
+
+    /* ===== VALUES GRID ===== */
+    .values-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; max-width: 48rem; margin: 0 auto; }
+    .value-card { background: var(--bg); border-radius: 0.75rem; padding: 1.5rem; box-shadow: var(--shadow-sm); }
+    .value-card svg { width: 2rem; height: 2rem; color: var(--accent); margin-bottom: 0.75rem; }
+    .value-card h3 { font-size: 1rem; font-weight: 600; color: var(--primary); margin-bottom: 0.25rem; }
+    .value-card p { font-size: 0.875rem; color: var(--muted-fg); line-height: 1.6; }
+    @media (max-width: 639px) { .values-grid { grid-template-columns: 1fr; } }
+
+    /* ===== SERVICES DETAIL ===== */
+    .services-detail-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; max-width: 56rem; margin: 0 auto; }
+    .service-detail-card {
+      background: var(--secondary); border-radius: 0.75rem; padding: 1.5rem;
+      transition: box-shadow 0.3s;
+    }
+    .service-detail-card:hover { box-shadow: var(--shadow-md); }
+    .service-detail-inner { display: flex; gap: 1rem; align-items: flex-start; }
+    .service-detail-icon {
+      width: 2.75rem; height: 2.75rem; border-radius: 0.5rem;
+      background: rgba(200,147,46,0.1); display: flex; align-items: center;
+      justify-content: center; flex-shrink: 0; transition: background 0.3s;
+    }
+    .service-detail-card:hover .service-detail-icon { background: rgba(200,147,46,0.2); }
+    .service-detail-icon svg { width: 1.25rem; height: 1.25rem; color: var(--accent); }
+    .service-detail-card h2 { font-size: 1rem; font-weight: 600; color: var(--primary); margin-bottom: 0.5rem; }
+    .service-detail-card p { font-size: 0.875rem; color: var(--muted-fg); line-height: 1.6; }
+    @media (max-width: 767px) { .services-detail-grid { grid-template-columns: 1fr; } }
+
+    /* ===== PORTFOLIO ===== */
+    .portfolio-list { max-width: 48rem; margin: 0 auto; }
+    .portfolio-item { margin-bottom: 4rem; }
+    .portfolio-item h3 { font-size: 1.125rem; font-weight: 600; color: var(--primary); margin-top: 1.25rem; }
+    .portfolio-item p { font-size: 0.875rem; color: var(--muted-fg); margin-top: 0.25rem; }
+
+    /* ===== CONTACT ===== */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; max-width: 64rem; margin: 0 auto; }
+    .contact-info-item {
+      display: flex; align-items: center; gap: 0.75rem;
+      font-size: 0.875rem; color: var(--fg); margin-bottom: 1rem;
+      transition: color 0.2s;
+    }
+    a.contact-info-item:hover { color: var(--accent); }
+    .contact-info-icon {
+      width: 2.5rem; height: 2.5rem; border-radius: 0.5rem;
+      background: rgba(200,147,46,0.1); display: flex; align-items: center;
+      justify-content: center; flex-shrink: 0;
+    }
+    .contact-info-icon svg { width: 1rem; height: 1rem; color: var(--accent); }
+    .contact-form {
+      background: var(--secondary); border-radius: 1rem; padding: 1.5rem 2rem;
+    }
+    .form-group { margin-bottom: 1.25rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    .form-label { display: block; font-size: 0.875rem; font-weight: 500; margin-bottom: 0.375rem; }
+    .form-input, .form-textarea {
+      width: 100%; padding: 0.625rem 0.75rem; border: 1px solid var(--border);
+      border-radius: var(--radius); font-size: 0.875rem; font-family: inherit;
+      background: var(--bg); color: var(--fg); transition: border-color 0.2s;
+      outline: none;
+    }
+    .form-input:focus, .form-textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(200,147,46,0.15); }
+    .form-textarea { min-height: 120px; resize: vertical; }
+    .form-error { font-size: 0.75rem; color: var(--destructive); margin-top: 0.25rem; }
+    @media (max-width: 1023px) { .contact-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 639px) { .form-row { grid-template-columns: 1fr; } }
+
+    /* ===== FAQ ACCORDION ===== */
+    .faq-list { max-width: 48rem; margin: 0 auto; }
+    .faq-item {
+      background: var(--secondary); border-radius: 0.75rem; padding: 0 1.5rem;
+      margin-bottom: 0.75rem; transition: box-shadow 0.3s;
+    }
+    .faq-item.open { box-shadow: var(--shadow-sm); }
+    .faq-question {
+      display: flex; justify-content: space-between; align-items: center;
+      width: 100%; padding: 1.25rem 0; border: none; background: none;
+      text-align: left; font-size: 0.875rem; font-weight: 500; color: var(--primary);
+      font-family: inherit; cursor: pointer; gap: 1rem;
+    }
+    .faq-question:hover { color: var(--accent); }
+    .faq-chevron {
+      width: 1rem; height: 1rem; flex-shrink: 0; color: var(--muted-fg);
+      transition: transform 0.2s;
+    }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+    .faq-answer {
+      max-height: 0; overflow: hidden; transition: max-height 0.3s ease, padding 0.3s ease;
+    }
+    .faq-item.open .faq-answer { max-height: 500px; }
+    .faq-answer-inner {
+      padding-bottom: 1.25rem; font-size: 0.875rem; color: var(--muted-fg); line-height: 1.6;
+    }
+
+    /* ===== NAV PAGES (tabs) ===== */
+    .page { display: none; }
+    .page.active { display: block; }
+  </style>
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<header class="navbar" id="navbar">
+  <nav class="container navbar-inner">
+    <a href="#" class="navbar-logo" onclick="showPage('home')"><img src="https://images.squarespace-cdn.com/content/v1/6799ca38af197617817b1bff/607dbb67-9d09-4995-9feb-0da0a973fa07/400dpiLogoCropped.png?format=1500w" alt="Spotless Trades Logo" style="height: 60px;"></a>
+    <div class="navbar-links" id="navLinks">
+      <a href="#" class="active" data-page="home" onclick="showPage('home')">Home</a>
+      <a href="#" data-page="about" onclick="showPage('about')">About</a>
+      <a href="#" data-page="services" onclick="showPage('services')">Services</a>
+      <a href="#" data-page="portfolio" onclick="showPage('portfolio')">Portfolio</a>
+      <a href="#" data-page="faq" onclick="showPage('faq')">FAQ</a>
+      <a href="#" data-page="contact" onclick="showPage('contact')">Contact</a>
+    </div>
+    <div class="navbar-right">
+      <a href="tel:0431453312" class="navbar-phone">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0431 453 312
+      </a>
+      <a href="#" class="btn btn-accent" onclick="showPage('contact')">Get a Free Quote</a>
+    </div>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" onclick="toggleMobile()">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </nav>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-overlay" id="mobileOverlay" onclick="toggleMobile()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-header">
+    <img src="https://images.squarespace-cdn.com/content/v1/6799ca38af197617817b1bff/607dbb67-9d09-4995-9feb-0da0a973fa07/400dpiLogoCropped.png?format=1500w" alt="Spotless Trades Logo" style="height: 36px;">
+    <button class="mobile-menu-close" onclick="toggleMobile()">✕</button>
+  </div>
+  <a href="#" class="active" data-page="home" onclick="showPage('home');toggleMobile()">Home</a>
+  <a href="#" data-page="about" onclick="showPage('about');toggleMobile()">About</a>
+  <a href="#" data-page="services" onclick="showPage('services');toggleMobile()">Services</a>
+  <a href="#" data-page="portfolio" onclick="showPage('portfolio');toggleMobile()">Portfolio</a>
+  <a href="#" data-page="faq" onclick="showPage('faq');toggleMobile()">FAQ</a>
+  <a href="#" data-page="contact" onclick="showPage('contact');toggleMobile()">Contact</a>
+  <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid var(--border)">
+    <a href="tel:0431453312" style="display:flex;align-items:center;gap:0.5rem;padding:0.5rem 0.75rem;font-size:0.875rem;color:var(--muted-fg)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      0431 453 312
+    </a>
+    <a href="#" class="btn btn-accent btn-full" style="margin-top:0.75rem" onclick="showPage('contact');toggleMobile()">Get a Free Quote</a>
+  </div>
+</div>
+
+<!-- ==================== HOME PAGE ==================== -->
+<div class="page active" id="page-home">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="reveal">
+          <p class="hero-eyebrow">Melbourne Bathroom Renovations</p>
+          <h1>Done Right. Fixed Price, No Shortcuts.</h1>
+          <p class="hero-desc">From compact ensuites to full rebuilds — precision workmanship, transparent pricing, and a renovation you'll love for years.</p>
+          <div class="hero-buttons">
+            <a href="#" class="btn btn-accent btn-lg" onclick="showPage('contact')">Book Free Consultation <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            <a href="#" class="btn btn-outline btn-lg" onclick="showPage('portfolio')">View Our Work</a>
+          </div>
+          <div class="hero-badges">
+            <span class="hero-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Licensed & Insured</span>
+            <span class="hero-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Fixed Pricing</span>
+            <span class="hero-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> On-Time Delivery</span>
+          </div>
+        </div>
+        <div class="reveal" style="transition-delay:200ms">
+          <div class="hero-image-wrap">
+            <!-- <div style="width:100%;aspect-ratio:3/4;border-radius:1rem;background:linear-gradient(135deg,#e8e4df 0%,#d4cfc8 50%,#c8c2b8 100%);box-shadow:var(--shadow-xl);display:flex;align-items:center;justify-content:center;color:var(--muted-fg);font-size:0.875rem">Modern Bathroom Image</div> -->
+            <div style="
+              width:100%;
+              height: 600px;
+              aspect-ratio:3/4;
+              border-radius:1rem;
+              background:url('./assets/hero-bathroom-DTWM2VJR.jpg') center/cover no-repeat;
+              box-shadow:var(--shadow-xl);
+              display:flex;
+              align-items:center;
+              justify-content:center;
+              color:#fff;
+              font-size:0.875rem;
+            ">
+            <div class="hero-stat">
+              <p class="hero-stat-num">150+</p>
+              <p class="hero-stat-label">Bathrooms Renovated</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Props -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Why Homeowners Trust Us</h2>
+        <p>Bathroom renovations for people who care about quality, built strictly to Australian Standards.</p>
+      </div>
+      <div class="props-grid">
+        <div class="prop-card reveal"><svg class="prop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><h3>Full Project Management</h3><p>One accountable team from demolition to handover</p></div>
+        <div class="prop-card reveal" style="transition-delay:80ms"><svg class="prop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><h3>Fixed Pricing</h3><p>Complete transparency — no grey areas or surprise costs</p></div>
+        <div class="prop-card reveal" style="transition-delay:160ms"><svg class="prop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><h3>Confirmed Dates</h3><p>Predictable start and completion scheduling</p></div>
+        <div class="prop-card reveal" style="transition-delay:240ms"><svg class="prop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="2.5"/><path d="M17.5 10.5a5 5 0 0 0-8.7 0"/><circle cx="6.5" cy="13.5" r="2.5"/><path d="M3 17.5a5 5 0 0 0 7 0"/></svg><h3>Tailored Design</h3><p>Built around your space and long-term goals</p></div>
+        <div class="prop-card reveal" style="transition-delay:320ms"><svg class="prop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg><h3>Quality Finishes</h3><p>Durable, functional, and visually sharp results</p></div>
+        <div class="prop-card reveal" style="transition-delay:400ms"><svg class="prop-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h3>Clear Communication</h3><p>You're informed at every stage of the project</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before/After -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Real Projects. Real Results.</h2>
+        <p>Drag the slider to see the transformation</p>
+      </div>
+      <!-- <div class="reveal">
+        <div class="ba-slider" id="baSlider1">
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,#d4cfc8,#b8c4d0);display:flex;align-items:center;justify-content:center;font-size:0.875rem;color:var(--muted-fg)">After</div>
+          <div class="ba-before-wrap" id="baBeforeWrap1" style="width:50%">
+            <div style="position:absolute;inset:0;background:linear-gradient(135deg,#e8b4b4,#d4a0a0);display:flex;align-items:center;justify-content:center;font-size:0.875rem;color:var(--muted-fg)">Before</div>
+          </div>
+          <div class="ba-divider" id="baDivider1" style="left:50%">
+            <div class="ba-handle">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1c2430" stroke-width="2" stroke-linecap="round"><path d="M5 3L2 8L5 13M11 3L14 8L11 13"/></svg>
+            </div>
+          </div>
+          <span class="ba-label ba-label-before">Before</span>
+          <span class="ba-label ba-label-after">After</span>
+        </div>
+      </div> -->
+      <div class="reveal">
+      <div class="ba-slider" id="baSlider1">
+        
+        <!-- After Image -->
+        <div style="
+          position:absolute;
+          inset:0;
+          background:url('./assets/after-bathroom-BDRMQ5vN.jpg') center/cover no-repeat;
+          display:flex;
+          align-items:center;
+          justify-content:center;
+          font-size:0.875rem;
+          color:#fff;
+        ">
+          After
+        </div>
+
+        <!-- Before Image -->
+        <div class="ba-before-wrap" id="baBeforeWrap1" style="width:50%">
+          <div style="
+            position:absolute;
+            inset:0;
+            background:url('./assets/before-bathroom-D-EG1cco.jpg') center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:0.875rem;
+            color:#fff;
+          ">
+            Before
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- Services Overview -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>End-to-End Bathroom Remodelling</h2>
+        <p>From first consult to final walkthrough — premium materials, tidy sites, reliable timelines.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal"><div class="service-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12l-8.5 8.5c-.83.83-2.17.83-3 0 0 0 0 0 0 0a2.12 2.12 0 0 1 0-3L12 9"/><path d="M17.64 15L22 10.64"/><path d="m20.91 11.7-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/></svg></div><h3>Demolition & Reconstruct</h3><p>Complete removal and space preparation</p></div>
+        <div class="service-card reveal" style="transition-delay:60ms"><div class="service-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><h3>Plumbing Modifications</h3><p>Expert plumbing tailored to your layout</p></div>
+        <div class="service-card reveal" style="transition-delay:120ms"><div class="service-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3>Electrical</h3><p>Lighting, power & switchboard upgrades</p></div>
+        <div class="service-card reveal" style="transition-delay:180ms"><div class="service-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/></svg></div><h3>Carpentry</h3><p>Custom work around baths and shelving</p></div>
+        <div class="service-card reveal" style="transition-delay:240ms"><div class="service-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg></div><h3>Waterproofing</h3><p>Certified AS 3740 compliant membranes</p></div>
+        <div class="service-card reveal" style="transition-delay:300ms"><div class="service-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div><h3>Tiling</h3><p>Precision tiling with professional grouting</p></div>
+        <div class="service-card reveal" style="transition-delay:360ms"><div class="service-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 11V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v7"/><path d="M2 11h20v3a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4v-3z"/><path d="M12 18v3"/></svg></div><h3>Painting</h3><p>Moisture-resistant, durable coverage</p></div>
+        <div class="service-card reveal" style="transition-delay:420ms"><div class="service-icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h8"/><path d="M4 18V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12 12v6"/></svg></div><h3>Fixture Fit-Off</h3><p>Professional fixture installation</p></div>
+      </div>
+      <div class="services-link reveal" style="transition-delay:350ms">
+        <a href="#" onclick="showPage('services')">View all services →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Steps -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Our 5-Step Process</h2>
+        <p>A clear, hassle-free pathway from first consult to handover.</p>
+      </div>
+      <div class="process-list">
+        <div class="process-step reveal"><div class="process-step-left"><div class="process-num">01</div><div class="process-line"></div></div><div class="process-step-content"><h3>Free Consult</h3><p>We visit your home to discuss your vision, review the space, and ask the key questions needed for planning.</p></div></div>
+        <div class="process-step reveal" style="transition-delay:100ms"><div class="process-step-left"><div class="process-num">02</div><div class="process-line"></div></div><div class="process-step-content"><h3>Quote & Scope</h3><p>We provide a detailed quotation covering all project elements with a suitable timeline.</p></div></div>
+        <div class="process-step reveal" style="transition-delay:200ms"><div class="process-step-left"><div class="process-num">03</div><div class="process-line"></div></div><div class="process-step-content"><h3>Design & Selection</h3><p>We help you select fittings, fixtures, tiles, and finishes that match your style and needs.</p></div></div>
+        <div class="process-step reveal" style="transition-delay:300ms"><div class="process-step-left"><div class="process-num">04</div><div class="process-line"></div></div><div class="process-step-content"><h3>Build & Deliver</h3><p>One coordinated team. Clean site. Precise scheduling. Trades arrive ready to work.</p></div></div>
+        <div class="process-step reveal" style="transition-delay:400ms"><div class="process-step-left"><div class="process-num">05</div></div><div class="process-step-content"><h3>Final Walkthrough</h3><p>We inspect every detail — grout lines, silicone, alignments — and fix anything before handover.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Don't Just Take Our Word For It</h2>
+        <p>See why Melbourne homeowners recommend Spotless Trades</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="stars"><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <blockquote>"Our experience with Mehdi's service was excellent on all counts. He was unfailingly courteous, prompt, flexible and professional. He kept our budget in mind throughout the entire project. We wholeheartedly recommend Spotless Trades."</blockquote>
+          <p class="source">— Google Review</p>
+        </div>
+        <div class="testimonial-card reveal" style="transition-delay:100ms">
+          <div class="stars"><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <blockquote>"Spotless Trades were helpful from quote to completion, kept communication open at all times, did an excellent job renovating our ensuite. Highly recommended."</blockquote>
+          <p class="source">— Google Review</p>
+        </div>
+        <div class="testimonial-card reveal" style="transition-delay:200ms">
+          <div class="stars"><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <blockquote>"I can highly recommend Mehdi for any bathroom renovations. He replaced my old bathroom vanity beautifully. Mehdi is courteous, punctual and meticulous with his work. Thanks so much Mehdi."</blockquote>
+          <p class="source">— Google Review</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Areas -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Areas We Service</h2>
+        <p>If your suburb isn't listed, we almost certainly service it — just ask</p>
+      </div>
+      <div class="areas-grid">
+        <div class="area-region reveal">
+          <h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> South-East Melbourne</h3>
+          <div class="area-tags">
+            <span class="area-tag">Endeavour Hills</span><span class="area-tag">Dandenong</span><span class="area-tag">Dandenong North</span><span class="area-tag">Narre Warren</span><span class="area-tag">Berwick</span><span class="area-tag">Clyde</span><span class="area-tag">Cranbourne</span><span class="area-tag">Keysborough</span><span class="area-tag">Noble Park</span><span class="area-tag">Rowville</span><span class="area-tag">Ferntree Gully</span><span class="area-tag">Wantirna</span><span class="area-tag">Mulgrave</span><span class="area-tag">Glen Waverley</span><span class="area-tag">Wheelers Hill</span>
+          </div>
+        </div>
+        <div class="area-region reveal" style="transition-delay:120ms">
+          <h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Inner & Bayside</h3>
+          <div class="area-tags">
+            <span class="area-tag">Elwood</span><span class="area-tag">Toorak</span><span class="area-tag">Hampton</span><span class="area-tag">Malvern</span><span class="area-tag">Prahran</span><span class="area-tag">Brighton</span><span class="area-tag">Oakleigh</span><span class="area-tag">Richmond</span><span class="area-tag">St Kilda</span><span class="area-tag">Beaumaris</span><span class="area-tag">Caulfield</span><span class="area-tag">Chadstone</span><span class="area-tag">Black Rock</span><span class="area-tag">Bentleigh East</span><span class="area-tag">Caulfield South</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="cta-content reveal">
+        <h2>Transform Your Vision Into the Perfect Bathroom</h2>
+        <p>Begin your design consultation today. Servicing Melbourne & South-East Suburbs.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn btn-accent btn-lg" onclick="showPage('contact')">Book Free Consultation <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="tel:0431453312" class="cta-phone">or call 0431 453 312</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== ABOUT PAGE ==================== -->
+<div class="page" id="page-about">
+  <section class="page-top">
+    <div class="container page-narrow">
+      <div class="reveal">
+        <p class="page-eyebrow">About Us</p>
+        <h1 class="page-title">Melbourne's Trusted Bathroom Renovation Team</h1>
+        <div class="prose">
+          <p>Spotless Trades is a trusted bathroom renovation company based in Endeavour Hills, proudly servicing Melbourne and the South-East suburbs. We specialise in complete bathroom, ensuite, laundry, and shower upgrades, delivering modern designs, licensed workmanship, and fully compliant renovations.</p>
+          <p>Our mission is simple: high-quality bathrooms, honest pricing, zero hassles, and 100% compliance.</p>
+          <p>With a strong local reputation, fast response times, and owner-managed projects, Spotless Trades has become one of Melbourne's go-to renovation teams for homeowners who want quality work done right the first time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal"><h2>Our Values</h2></div>
+      <div class="values-grid">
+        <div class="value-card reveal"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><h3>Licensed & Compliant</h3><p>All work meets Australian building standards.</p></div>
+        <div class="value-card reveal" style="transition-delay:100ms"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><h3>Owner-Managed</h3><p>Every project personally overseen — no middlemen.</p></div>
+        <div class="value-card reveal" style="transition-delay:200ms"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg><h3>Quality First</h3><p>Premium materials, no shortcuts on any trade.</p></div>
+        <div class="value-card reveal" style="transition-delay:300ms"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg><h3>Customer Focused</h3><p>Clear communication and honest pricing always.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== SERVICES PAGE ==================== -->
+<div class="page" id="page-services">
+  <section class="page-top">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="page-eyebrow">Our Services</p>
+        <h1 class="page-title">Complete Bathroom Renovation Services</h1>
+        <p class="page-desc">Every stage handled by qualified professionals with premium materials and meticulous attention to detail.</p>
+      </div>
+      <div class="services-detail-grid">
+        <div class="service-detail-card reveal"><div class="service-detail-inner"><div class="service-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12l-8.5 8.5c-.83.83-2.17.83-3 0a2.12 2.12 0 0 1 0-3L12 9"/><path d="M17.64 15L22 10.64"/></svg></div><div><h2>Demolition & Reconstruct</h2><p>Complete removal of old fixtures, fittings and debris with skip bins provided. Full space preparation for your new bathroom.</p></div></div></div>
+        <div class="service-detail-card reveal" style="transition-delay:70ms"><div class="service-detail-inner"><div class="service-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><div><h2>Plumbing Modifications</h2><p>Expert plumbing works tailored to your bathroom requirements ensuring your needs are met in the best possible way.</p></div></div></div>
+        <div class="service-detail-card reveal" style="transition-delay:140ms"><div class="service-detail-inner"><div class="service-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><h2>Electrical</h2><p>Lighting installation, power points, switchboard upgrades and more — all complying with Australian industry standards.</p></div></div></div>
+        <div class="service-detail-card reveal" style="transition-delay:210ms"><div class="service-detail-inner"><div class="service-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/></svg></div><div><h2>Carpentry</h2><p>Custom carpentry services around baths, basins, toilet seats and shelves once old structures are removed.</p></div></div></div>
+        <div class="service-detail-card reveal" style="transition-delay:280ms"><div class="service-detail-inner"><div class="service-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg></div><div><h2>Waterproofing</h2><p>Waterproof membrane applied to all wet areas with proper overlaps, curing, and full compliance with AS 3740.</p></div></div></div>
+        <div class="service-detail-card reveal" style="transition-delay:350ms"><div class="service-detail-inner"><div class="service-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div><div><h2>Tiling</h2><p>Surface preparation, layout planning, precision tile laying, professional grouting and polishing for a flawless finish.</p></div></div></div>
+        <div class="service-detail-card reveal" style="transition-delay:420ms"><div class="service-detail-inner"><div class="service-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 11V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v7"/><path d="M2 11h20v3a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4v-3z"/></svg></div><div><h2>Painting</h2><p>Surface prep, primer, and moisture-resistant paint with multiple coats for even, durable coverage and a flawless finish.</p></div></div></div>
+        <div class="service-detail-card reveal" style="transition-delay:490ms"><div class="service-detail-inner"><div class="service-detail-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h8M4 18V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12 12v6"/></svg></div><div><h2>Fixture Fit-Off</h2><p>Professional installation of shower screens, vanity, bathtub, toilet, and towel rails with correct alignment and sealing.</p></div></div></div>
+      </div>
+      <div class="reveal" style="text-align:center;margin-top:3.5rem;transition-delay:400ms">
+        <a href="#" class="btn btn-accent btn-lg" onclick="showPage('contact')">Get a Free Quote <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PORTFOLIO PAGE ==================== -->
+<div class="page" id="page-portfolio">
+  <section class="page-top">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="page-eyebrow">Portfolio</p>
+        <h1 class="page-title">Our Recent Projects</h1>
+        <p class="page-desc">Drag the slider to see the before and after of each renovation.</p>
+      </div>
+      <div class="portfolio-list">
+        <div class="portfolio-item reveal">
+          <div class="ba-slider" id="baSlider2">
+            <div style="position:absolute;inset:0;background:linear-gradient(135deg,#d4cfc8,#b8c4d0);display:flex;align-items:center;justify-content:center;font-size:0.875rem;color:var(--muted-fg)">After</div>
+            <div class="ba-before-wrap" style="width:50%"><div style="position:absolute;inset:0;background:linear-gradient(135deg,#e8b4b4,#d4a0a0);display:flex;align-items:center;justify-content:center;font-size:0.875rem;color:var(--muted-fg)">Before</div></div>
+            <div class="ba-divider" style="left:50%"><div class="ba-handle"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1c2430" stroke-width="2" stroke-linecap="round"><path d="M5 3L2 8L5 13M11 3L14 8L11 13"/></svg></div></div>
+            <span class="ba-label ba-label-before">Before</span><span class="ba-label ba-label-after">After</span>
+          </div>
+          <h3>Complete Ensuite Renovation — Endeavour Hills</h3>
+          <p>Full demolition and rebuild into a modern bathroom with walk-in shower and floating vanity.</p>
+        </div>
+        <div class="portfolio-item reveal" style="transition-delay:120ms">
+          <div class="ba-slider" id="baSlider3">
+            <div style="position:absolute;inset:0;background:linear-gradient(135deg,#c8d4c8,#a8b8a8);display:flex;align-items:center;justify-content:center;font-size:0.875rem;color:var(--muted-fg)">After</div>
+            <div class="ba-before-wrap" style="width:50%"><div style="position:absolute;inset:0;background:linear-gradient(135deg,#d4c8b4,#c0b4a0);display:flex;align-items:center;justify-content:center;font-size:0.875rem;color:var(--muted-fg)">Before</div></div>
+            <div class="ba-divider" style="left:50%"><div class="ba-handle"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1c2430" stroke-width="2" stroke-linecap="round"><path d="M5 3L2 8L5 13M11 3L14 8L11 13"/></svg></div></div>
+            <span class="ba-label ba-label-before">Before</span><span class="ba-label ba-label-after">After</span>
+          </div>
+          <h3>Family Bathroom Upgrade — Dandenong</h3>
+          <p>Transformed an aging family bathroom with new waterproofing, tiling, and premium fixtures.</p>
+        </div>
+        <div class="portfolio-item reveal" style="transition-delay:240ms">
+          <div class="ba-slider" id="baSlider4">
+            <div style="position:absolute;inset:0;background:linear-gradient(135deg,#c8ccd4,#b0b8c4);display:flex;align-items:center;justify-content:center;font-size:0.875rem;color:var(--muted-fg)">After</div>
+            <div class="ba-before-wrap" style="width:50%"><div style="position:absolute;inset:0;background:linear-gradient(135deg,#d4d0c4,#c0bca8);display:flex;align-items:center;justify-content:center;font-size:0.875rem;color:var(--muted-fg)">Before</div></div>
+            <div class="ba-divider" style="left:50%"><div class="ba-handle"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1c2430" stroke-width="2" stroke-linecap="round"><path d="M5 3L2 8L5 13M11 3L14 8L11 13"/></svg></div></div>
+            <span class="ba-label ba-label-before">Before</span><span class="ba-label ba-label-after">After</span>
+          </div>
+          <h3>Compact Bathroom Renovation — Brighton</h3>
+          <p>Maximised space with clever design, wall-hung fixtures, and large-format tiles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== CONTACT PAGE ==================== -->
+<div class="page" id="page-contact">
+  <section class="page-top">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="page-eyebrow">Contact Us</p>
+          <h1 class="page-title">Let's Discuss Your Renovation</h1>
+          <p style="color:var(--muted-fg);line-height:1.7;margin-top:1rem">Send us a message and we'll get back to you within 24 hours to arrange your free consultation.</p>
+          <div style="margin-top:2.5rem">
+            <a href="tel:0431453312" class="contact-info-item">
+              <div class="contact-info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+              0431 453 312
+            </a>
+            <a href="mailto:info@spotlesstrades.com.au" class="contact-info-item">
+              <div class="contact-info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+              info@spotlesstrades.com.au
+            </a>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              87/78 Heatherton Rd, Endeavour Hills VIC 3802
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+              <div><p>Mon–Fri: 8am – 6pm</p><p>Sat: 8am – 4pm</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal" style="transition-delay:150ms">
+          <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+            <div class="form-group">
+              <label class="form-label" for="cf-name">Full Name *</label>
+              <input class="form-input" type="text" id="cf-name" placeholder="Your name" required maxlength="100" />
+              <p class="form-error" id="err-name"></p>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="cf-email">Email *</label>
+                <input class="form-input" type="email" id="cf-email" placeholder="you@example.com" required maxlength="255" />
+                <p class="form-error" id="err-email"></p>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cf-phone">Phone *</label>
+                <input class="form-input" type="tel" id="cf-phone" placeholder="04XX XXX XXX" required maxlength="20" />
+                <p class="form-error" id="err-phone"></p>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cf-suburb">Suburb</label>
+              <input class="form-input" type="text" id="cf-suburb" placeholder="e.g. Endeavour Hills" maxlength="100" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cf-message">Message *</label>
+              <textarea class="form-textarea" id="cf-message" placeholder="Tell us about your renovation project..." required maxlength="2000"></textarea>
+              <p class="form-error" id="err-message"></p>
+            </div>
+            <button type="submit" class="btn btn-accent btn-full" id="contactSubmitBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== FAQ PAGE ==================== -->
+<div class="page" id="page-faq">
+  <section class="page-top">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="page-eyebrow">FAQ</p>
+        <h1 class="page-title">Frequently Asked Questions</h1>
+        <p class="page-desc">Everything you need to know about our renovation process.</p>
+      </div>
+      <div class="faq-list reveal" style="transition-delay:100ms" id="faqList">
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">How long does a typical bathroom renovation take?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Most bathroom renovations take between 2–4 weeks depending on scope, size, and complexity. We provide confirmed start and completion dates before any work begins.</div></div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Do you provide a written quote?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Yes, every project receives a detailed, itemised quote with fixed pricing. No hidden costs — what we quote is what you pay.</div></div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Are you fully licensed and insured?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Absolutely. All our tradespeople are licensed, and Spotless Trades carries comprehensive insurance including public liability and workmanship coverage.</div></div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Do you handle all trades?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">We manage everything. From plumbing and electrical to tiling and waterproofing, one coordinated team handles the entire renovation.</div></div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">What areas do you service?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">We service Melbourne and the greater South-East suburbs including Endeavour Hills, Dandenong, Berwick, Cranbourne, Brighton, Toorak, Glen Waverley, and many more.</div></div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Can you help with design?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Yes! We offer a complimentary design consultation where we help you select fittings, fixtures, tiles, and finishes that suit your style, space, and budget.</div></div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">Do you offer a warranty?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Yes, all renovations come with a written workmanship warranty. We stand behind the quality of our work and address any issues promptly.</div></div></div>
+        <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">What does the free consultation include?<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">We visit your home, discuss your ideas, review the existing space, take measurements, and provide expert advice on what's achievable within your budget.</div></div></div>
+      </div>
+      <div class="reveal" style="text-align:center;margin-top:3.5rem;transition-delay:200ms">
+        <p style="color:var(--muted-fg);margin-bottom:1rem">Still have questions?</p>
+        <a href="#" class="btn btn-accent" onclick="showPage('contact')">Contact Us <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer" id="siteFooter">
+  <div class="container footer-inner">
+    <div class="footer-grid">
+      <div>
+        <a href="#" class="navbar-logo" onclick="showPage('home')"><img src="https://images.squarespace-cdn.com/content/v1/6799ca38af197617817b1bff/607dbb67-9d09-4995-9feb-0da0a973fa07/400dpiLogoCropped.png?format=1500w" alt="Spotless Trades Logo" style="height: 60px;"></a>
+        <p>Trusted bathroom renovation company based in Endeavour Hills, servicing Melbourne & the South-East. High-quality bathrooms, honest pricing, zero hassles.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('home')">Home</a></li>
+          <li><a href="#" onclick="showPage('about')">About</a></li>
+          <li><a href="#" onclick="showPage('services')">Services</a></li>
+          <li><a href="#" onclick="showPage('portfolio')">Portfolio</a></li>
+          <li><a href="#" onclick="showPage('faq')">FAQ</a></li>
+          <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Monday – Friday: 8am – 6pm</p>
+        <p>Saturday: 8am – 4pm</p>
+        <p>Sunday: Closed</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div style="display:flex;flex-direction:column;gap:0.75rem">
+          <a href="tel:0431453312" class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 0431 453 312</a>
+          <a href="mailto:info@spotlesstrades.com.au" class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> info@spotlesstrades.com.au</a>
+          <span class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 87/78 Heatherton Rd, Endeavour Hills VIC 3802</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Spotless Trades. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+// ===== PAGE NAVIGATION =====
+function showPage(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + page).classList.add('active');
+  document.querySelectorAll('.navbar-links a, .mobile-menu a[data-page]').forEach(a => {
+    a.classList.toggle('active', a.dataset.page === page);
+  });
+  window.scrollTo(0, 0);
+  setTimeout(initReveal, 50);
+  initSliders();
+}
+
+// ===== MOBILE MENU =====
+function toggleMobile() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+  document.getElementById('mobileOverlay').classList.toggle('open');
+}
+
+// ===== NAVBAR SCROLL =====
+window.addEventListener('scroll', function() {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+}, { passive: true });
+
+// ===== SCROLL REVEAL =====
+function initReveal() {
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.page.active .reveal:not(.visible)').forEach(function(el) {
+    observer.observe(el);
+  });
+}
+
+// ===== BEFORE/AFTER SLIDERS =====
+function initSliders() {
+  document.querySelectorAll('.page.active .ba-slider').forEach(function(slider) {
+    if (slider._initialized) return;
+    slider._initialized = true;
+    var isDragging = false;
+    var beforeWrap = slider.querySelector('.ba-before-wrap');
+    var divider = slider.querySelector('.ba-divider');
+
+    function update(clientX) {
+      var rect = slider.getBoundingClientRect();
+      var x = Math.max(0, Math.min(clientX - rect.left, rect.width));
+      var pct = (x / rect.width) * 100;
+      beforeWrap.style.width = pct + '%';
+      divider.style.left = pct + '%';
+    }
+    slider.addEventListener('pointerdown', function(e) {
+      isDragging = true;
+      e.target.setPointerCapture && e.target.setPointerCapture(e.pointerId);
+      update(e.clientX);
+    });
+    slider.addEventListener('pointermove', function(e) { if (isDragging) update(e.clientX); });
+    slider.addEventListener('pointerup', function() { isDragging = false; });
+    slider.addEventListener('pointerleave', function() { isDragging = false; });
+  });
+}
+
+// ===== FAQ ACCORDION =====
+function toggleFaq(btn) {
+  var item = btn.parentElement;
+  var wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(function(el) { el.classList.remove('open'); });
+  if (!wasOpen) item.classList.add('open');
+}
+
+// ===== CONTACT FORM =====
+function handleContactSubmit(e) {
+  e.preventDefault();
+  var name = document.getElementById('cf-name').value.trim();
+  var email = document.getElementById('cf-email').value.trim();
+  var phone = document.getElementById('cf-phone').value.trim();
+  var message = document.getElementById('cf-message').value.trim();
+  var valid = true;
+
+  document.getElementById('err-name').textContent = name ? '' : 'Name is required';
+  document.getElementById('err-email').textContent = email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? '' : 'Valid email required';
+  document.getElementById('err-phone').textContent = phone ? '' : 'Phone is required';
+  document.getElementById('err-message').textContent = message ? '' : 'Message is required';
+
+  if (!name || !email || !phone || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return;
+
+  var btn = document.getElementById('contactSubmitBtn');
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+  setTimeout(function() {
+    alert('Message sent! We\'ll be in touch within 24 hours.');
+    document.getElementById('contactForm').reset();
+    btn.disabled = false;
+    btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Send Message';
+  }, 1000);
+}
+
+// ===== INIT =====
+document.addEventListener('DOMContentLoaded', function() {
+  initReveal();
+  initSliders();
+});
+</script>
+</body>
+</html>
